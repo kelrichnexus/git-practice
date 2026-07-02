@@ -1,4 +1,10 @@
-# Git practice
-i am learning Git one step at a time
-Git helps developers track changes
-Learning Linux is improving my problem-solving skills
+# Git Practice
+## About 
+This repository documents my journey learning Git, Github, Linux, And DevOps.
+## Skills Learned
+- Linux navigation
+- Git basics
+- Github
+- VS Code
+## Goal
+Become a professional DevOps Engineer.
